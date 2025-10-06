@@ -1,0 +1,170 @@
+[
+    {
+        "id": 1,
+        "image": "1.jpg",
+        "bannerImg": "1.jpg",
+        "title": "Paragliding",
+        "price": "15,500"
+    },
+    {
+        "id": 2,
+        "image": "2.jpg",
+        "bannerImg": "2.jpg",
+        "title": "Coastal Adventure",
+        "price": "15,500"
+    },
+    {
+        "id": 3,
+        "image": "tour_5_3.jpg",
+        "bannerImg": "tour_5_3.jpg",
+        "title": "Departure",
+        "price": "16,500"
+    },
+    {
+        "id": 4,
+        "image": "tour_5_4.jpg",
+        "bannerImg": "tour_5_4.jpg",
+        "title": "Cultural Immersion",
+        "price": "16,500"
+    },
+    {
+        "id": 5,
+        "image": "tour_5_5.jpg",
+        "bannerImg": "tour_5_5.jpg",
+        "title": "Mountain Campaign",
+        "price": "16,500"
+    },
+    {
+        "id": 6,
+        "image": "tour_5_6.jpg",
+        "bannerImg": "tour_5_6.jpg",
+        "title": "Lake Fishing",
+        "price": "16,500"
+    },
+    {
+        "id": 7,
+        "image": "tour_5_7.jpg",
+        "bannerImg": "tour_5_7.jpg",
+        "title": "Cycling",
+        "price": "16,500"
+    },
+    {
+        "id": 8,
+        "image": "tour_5_8.jpg",
+        "bannerImg": "tour_5_8.jpg",
+        "title": "Hammock on the beach",
+        "price": "16,500"
+    },
+    {
+        "id": 9,
+        "image": "tour_5_8.jpg",
+        "bannerImg": "tour_5_8.jpg",
+        "title": "Paragliding",
+        "price": "15,500"
+    },
+    {
+        "id": 10,
+        "image": "2.jpg",
+        "bannerImg": "2.jpg",
+        "title": "Coastal Adventure",
+        "price": "15,500"
+    },
+    {
+        "id": 11,
+        "image": "tour_5_6.jpg",
+        "bannerImg": "tour_5_6.jpg",
+        "title": "Departure",
+        "price": "16,500"
+    },
+    {
+        "id": 12,
+        "image": "tour_5_5.jpg",
+        "bannerImg": "tour_5_5.jpg",
+        "title": "Cultural Immersion",
+        "price": "16,500"
+    },
+    {
+        "id": 13,
+        "image": "tour_5_4.jpg",
+        "bannerImg": "tour_5_4.jpg",
+        "title": "Mountain Campaign",
+        "price": "16,500"
+    },
+    {
+        "id": 14,
+        "image": "tour_5_3.jpg",
+        "bannerImg": "tour_5_3.jpg",
+        "title": "Lake Fishing",
+        "price": "16,500"
+    },
+    {
+        "id": 15,
+        "image": "tour_5_2.jpg",
+        "bannerImg": "tour_5_2.jpg",
+        "title": "Cycling",
+        "price": "16,500"
+    },
+    {
+        "id": 16,
+        "image": "tour_5_1.jpg",
+        "bannerImg": "tour_5_1.jpg",
+        "title": "Hammock on the beach",
+        "price": "16,500"
+    },
+    {
+        "id": 17,
+        "image": "tour_5_1.jpg",
+        "bannerImg": "tour_5_1.jpg",
+        "title": "Paragliding",
+        "price": "15,500"
+    },
+    {
+        "id": 18,
+        "image": "2.jpg",
+        "bannerImg": "2.jpg",
+        "title": "Coastal Adventure",
+        "price": "15,500"
+    },
+    {
+        "id": 19,
+        "image": "tour_5_3.jpg",
+        "bannerImg": "tour_5_3.jpg",
+        "title": "Departure",
+        "price": "16,500"
+    },
+    {
+        "id": 20,
+        "image": "tour_5_4.jpg",
+        "bannerImg": "tour_5_4.jpg",
+        "title": "Cultural Immersion",
+        "price": "16,500"
+    },
+    {
+        "id": 21,
+        "image": "tour_5_5.jpg",
+        "bannerImg": "tour_5_5.jpg",
+        "title": "Mountain Campaign",
+        "price": "16,500"
+    },
+    {
+        "id": 22,
+        "image": "tour_5_6.jpg",
+        "bannerImg": "tour_5_6.jpg",
+        "title": "Lake Fishing",
+        "price": "16,500"
+    },
+    {
+        "id": 23,
+        "image": "tour_5_7.jpg",
+        "bannerImg": "tour_5_7.jpg",
+        "title": "Cycling",
+        "price": "16,500"
+    },
+    {
+        "id": 24,
+        "image": "tour_5_8.jpg",
+        "bannerImg": "tour_5_8.jpg",
+        "title": "Hammock on the beach",
+        "price": "16,500"
+    }
+]
